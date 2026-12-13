@@ -1,5 +1,10 @@
 # Changelog
 
+## [v3.2.1](https://github.com/thaim/actions/compare/v3.2.0...v3.2.1) - 2026-12-13
+
+### Internal Changes
+- chore(deps): update aquaproj/aqua-installer action to v4.1.2 by @renovate[bot] in https://github.com/thaim/actions/pull/102
+
 ## [v3.2.0](https://github.com/thaim/actions/compare/v3.1.0...v3.2.0) - 2026-11-15
 
 ### New Features & Bug Fixes
