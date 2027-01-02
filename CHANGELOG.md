@@ -1,5 +1,12 @@
 # Changelog
 
+## [v3.2.1](https://github.com/thaim/actions/compare/v3.2.0...v3.2.1) - 2027-01-02
+
+### Internal Changes
+- chore(deps): update aquaproj/aqua-installer action to v4.1.2 by @renovate[bot] in https://github.com/thaim/actions/pull/102
+- chore(deps): update aquaproj/aqua-installer action to v4.2.1 by @renovate[bot] in https://github.com/thaim/actions/pull/104
+- chore(deps): update amannn/action-semantic-pull-request action to v6.1.5 by @renovate[bot] in https://github.com/thaim/actions/pull/101
+
 ## [v3.2.0](https://github.com/thaim/actions/compare/v3.1.0...v3.2.0) - 2026-11-15
 
 ### New Features & Bug Fixes
